@@ -8,6 +8,14 @@ Entry for the make.fun bounty "Your Pillow's Funniest One-Line Complaint
 About You". The program writes one sentence — the pillow's complaint about
 its owner — to `/output/entry.txt`.
 
+## Why this line
+
+Everyone knows the cold-side flip: you hunt for the one cool patch of
+pillow like it is a treasure, then immediately drool all over the prize.
+The pillow's complaint lands because it frames that drool as animal
+behavior — not an accident, but marking territory — so the pillow sounds
+less like bedding and more like a betrayed roommate.
+
 ## Run
 
 ```bash
